@@ -8,5 +8,3 @@ then giving 5-10 minutes for individual work on the task. Finally as a class the
 go over the “right” way to do it, and see if any one had done it another way.
 
 """
-
-print("yes")
