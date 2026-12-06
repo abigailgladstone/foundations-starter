@@ -1,6 +1,6 @@
 """
 Prompt: Ask students to create a code with the sentance "He went to the store."
-Then have them split the code in half, and have the user input a word in the middle.
+Then have them split the code in half, print each half, then have the user input a word in the middle.
 
 
 The instructor will run this activity by first as a class setting up the sentance variable,
