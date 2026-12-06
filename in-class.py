@@ -1,10 +1,10 @@
 """
-Prompt: Create a code that asks the user for a sentence and a funny word.
-Then have the funny word be placed in the middle of the sentence.
+Prompt: Ask students to create a code with the sentance "He went to the store."
+Then have them split the code in half, and have the user input a word in the middle.
 
 
-The instructor will run this activity by first as a class doing the first line together,
+The instructor will run this activity by first as a class setting up the sentance variable,
 then giving 5-10 minutes for individual work on the task. Finally as a class the instructor will
-go over the “right” way to do it, and see if any one had done it another way.
+go over the given way to do it, and see if any one had done it another way.
 
 """
