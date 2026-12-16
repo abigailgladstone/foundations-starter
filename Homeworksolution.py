@@ -23,7 +23,7 @@ def get_goods():
 #task 2
 def get_prices(a_list):
     """this function uses a list to match user inputed
-    prices per item in the list it is called with. """
+    prices per item in the list it is called with. (hint: when calling this function call it with goods_list)  """
     goods_prices_list =[]
     for i in range(len(a_list)): #the loop will only run for as many baked goods were inputed
         goods_price = float(input(f" what is the price of {a_list[i]} "))
